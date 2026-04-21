@@ -1,0 +1,5 @@
+{"id": "sql-injection-1", "owner": "example", "repo": "webapp", "pr": 101, "expected_categories": ["security"]}
+{"id": "n-plus-1-query", "owner": "example", "repo": "webapp", "pr": 102, "expected_categories": ["performance"]}
+{"id": "missing-null-check", "owner": "example", "repo": "api", "pr": 210, "expected_categories": ["correctness"]}
+{"id": "hardcoded-secret", "owner": "example", "repo": "infra", "pr": 33, "expected_categories": ["security"]}
+{"id": "unbounded-recursion", "owner": "example", "repo": "utils", "pr": 77, "expected_categories": ["correctness", "performance"]}
